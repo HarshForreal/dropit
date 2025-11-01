@@ -1,0 +1,1 @@
+export const ROOM_EXPIRE_TIME = 15 * 60 * 1000; // 15 min timer.
